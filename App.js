@@ -125,7 +125,7 @@ function App() {
         name: "Job Tracker",
         description: "A full-stack job tracking application built with React, Node.js, Express, and SQL to manage job applications, status updates, and deadlines efficiently.",
         img: jobtrackerImg,
-        link: "https://shyam123shan.github.io/Jobportal/" // live project link
+        link: "https://shyam123shan.github.io/Jobportal/" 
       },
       {
         name: "IR Underwater Communication System",
