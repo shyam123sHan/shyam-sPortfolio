@@ -117,7 +117,7 @@ function App() {
       </section>
 
       {/* Projects Section */}
-  <section className="projects" id="projects">
+ <section className="projects" id="projects">
   <h2 className="heading">Projects</h2>
   <div className="projects-box">
     {[
@@ -125,7 +125,7 @@ function App() {
         name: "Job Tracker",
         description: "A full-stack job tracking application built with React, Node.js, Express, and SQL to manage job applications, status updates, and deadlines efficiently.",
         img: jobtrackerImg,
-        link: "https://github.com/yourusername/job-tracker" // add your project link here
+        link: "https://shyam123shan.github.io/Jobportal/" // live project link
       },
       {
         name: "IR Underwater Communication System",
