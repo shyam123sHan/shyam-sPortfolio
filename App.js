@@ -134,7 +134,7 @@ function App() {
       }
     ].map((project, i) => (
       <div className="project-card" key={i}>
-        <img src={project.img} alt={project.name} />
+        <img src={project.img} alt={project.name} /> //image
         <h3>{project.name}</h3>
         <p>{project.description}</p>
 
